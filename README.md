@@ -123,4 +123,3 @@ Kısayollar ve yakalama ayarları [Türkçe kullanım kılavuzunda](GUIDE.tr.md)
 
 ---
 
-Bu proje yapay zeka kodlama araçları (Claude Code) yardımıyla geliştirildi; kodu inceleyip test ettim.
